@@ -1,0 +1,8 @@
+$ git init "to initialize the git to the folder "
+$ git add . "to add the repo"
+$ git branch -m main "make it main repo"
+$ git commit -m "first " ,"add comitt "
+$ git config --global user.name thorvs  "this command to link the git hub "
+$ git config --global user.email vinjai654@gmail.com "to add email id "
+$ git remote add origin https://github.com/thorvs/git-basics-A2120.git "to link git hub"
+$ git push -u origin main  "adds the code"
